@@ -1,0 +1,12 @@
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+.footer img {
+    width: 100px;
+    height: 100px;
+    margin-right: 1rem;
+}

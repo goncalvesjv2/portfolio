@@ -1,0 +1,58 @@
+.acordeon .button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin: 1rem 0;
+    padding: 0.5rem 2rem;
+    border-radius: 0.5rem;
+    background: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: left;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.acordeon .button:hover {
+    background-color: #55569E;
+    border-color: #55569E;
+    cursor: pointer;
+}
+
+.acordeon .button::after {
+    content: "";
+    background-image: url(../img/arrow-bottom.svg);
+    display: inline-block;
+    width: 1.5rem;
+    height: 1rem;
+    background-size: contain;
+    background-repeat: no-repeat;
+    vertical-align: middle;
+    align-self: center;
+    transition: transform 0.3s;
+}
+
+.acordeon.open,
+.acordeon.open .button {
+    background-color: #55569E;
+    border-color: #55569E;
+    border-radius: 0.5rem;
+
+}
+
+.acordeon.open .content {
+    display: block;
+    padding-left: 1rem;
+    padding-bottom: 0.5rem;
+}
+
+.acordeon.open .button::after {
+    transform: rotate(180deg);
+}
+
+.acordeon .content {
+    display: none;
+    background: transparent;
+}

@@ -1,0 +1,42 @@
+.acordeon.open .content .languages {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    list-style: none;
+    padding-left: 1rem;
+    padding-bottom: 0.5rem;
+} 
+
+.acordeon.open .content {
+    display: block;
+    padding-left: 1rem;
+    padding-bottom: 0.5rem;
+}
+
+.acordeon.open .content .languages li::before {
+    content: "";
+    display: inline-block;
+    width: 1rem;
+    height: 1rem;
+    margin-right: 0.5rem;
+    background-image: url(../img/check.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    vertical-align: middle;
+}
+
+@media screen and (min-width: 768px) {
+    .acordeon.open #skills {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .acordeon.open .content .languages {
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
+        list-style: none;
+        padding-left: 1rem;
+        padding-bottom: 0.5rem;
+    }
+}

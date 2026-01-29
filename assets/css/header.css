@@ -1,0 +1,88 @@
+.header {
+    position: relative;
+}
+
+.header::after {
+    content: "";
+    display: block;
+    width: 2rem;
+    height: 2rem;
+    background-image: url(../img/point.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.header img.photo {
+    display: block;
+    border-radius: 50%;
+    width: 250px;
+    height: 250px;
+    margin: 0 auto;
+}
+
+.header .info {
+    margin-bottom: 2rem;
+}
+
+.header .info p.job::before {
+    content: "";
+    display: inline-block;
+    width: 1.2rem;
+    height: 1.2rem;
+    margin-right: 0.5rem;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-image: url(../img/job.svg);
+    vertical-align: middle;
+}
+
+.header .info p.local::before {
+    content: "";
+    display: inline-block;
+    width: 1.2rem;
+    height: 1.2rem;
+    margin-right: 0.5rem;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-image: url(../img/local.svg);
+    vertical-align: middle;
+}
+
+.header .info p.phone::before {
+    content: "";
+    display: inline-block;
+    width: 1.2rem;
+    height: 1.2rem;
+    margin-right: 0.5rem;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-image: url(../img/phone.svg);
+    vertical-align: middle;
+}
+
+.header .info p.email::before {
+    content: "";
+    display: inline-block;
+    width: 1.2rem;
+    height: 1.2rem;
+    margin-right: 0.5rem;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-image: url(../img/email.svg);
+    vertical-align: middle;
+}
+
+@media screen and (min-width: 768px) {
+    .header {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .header .info h1 {
+        text-align: start;
+    }
+}

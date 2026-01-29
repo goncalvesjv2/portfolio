@@ -1,0 +1,22 @@
+.skills {
+    padding-left: 1rem;
+}
+
+ul.hard-skills {
+    display: flex;
+    gap: 0.5rem;
+    padding: 0;
+    list-style: none;
+}
+
+.content .skills li img {
+    height: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+ul.soft-skills {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-left: 1rem;
+}

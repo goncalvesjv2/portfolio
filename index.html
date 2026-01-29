@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio João Victor</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/header.css">
+    <link rel="stylesheet" href="assets/css/acordeon.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    <link rel="stylesheet" href="assets/css/skills.css">
+    <link rel="stylesheet" href="assets/css/languages.css">
+    <link rel="stylesheet" href="assets/css/education.css">
+    <link rel="stylesheet" href="assets/css/portfolio.css">
+    <link rel="stylesheet" href="assets/css/experience.css">
+</head>
+<body>
+    <main class="main">
+        <header class="header">
+            <img src="https://avatars.githubusercontent.com/u/134209929?v=4" alt="Foto de Perfil" class="photo" id="profile.photo">
+            
+            <div class="info">
+                <h1>Olá,<br> eu sou <br> <span id="profile.name">Carregando...</span></h1>
+                <p class="job" id="profile.job">Carregando...</p>
+                <p class="local" id="profile.local">Carregando...</p>
+                <p class="phone"><a href="tel:(12)99219-7191" target="_blank" id="profile.phone">Carregando...</a></p>
+                <p class="email"><a href="mailto:joaogoncalves3m@gmail.com" target="_blank" id="profile.email">Carregando...</a></p>
+            </div>
+        </header>
+
+        <section class="acordeon">
+            <button class="button">Skills</button>
+            <div class="content" id="skills">
+                <div class="skills">
+                    <h3 class="title-skills">Habilidades profissionais:</h3>
+                    <ul class="hard-skills" id="profile.skills.hardSkills">
+                    </ul>
+                </div>
+                <div class="skills">
+                    <h3 class="title-skills">Habilidades pessoais:</h3>
+                    <ul class="soft-skills" id="profile.skills.softSkills">
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="acordeon">
+            <button class="button">Idiomas</button>
+            <div class="content">
+                <ul class="languages" id="profile.languages">
+                </ul>
+            </div>
+        </section>
+
+        <section class="acordeon">
+            <button class="button">Educação</button>
+            <div class="content">
+                <ul class="education" id="profile.education">
+                    <li>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="acordeon">
+            <button class="button">Portfolio</button>
+            <div class="content">
+                <ul class="portfolio" id="profile.portfolio">
+                </ul>
+            </div>
+        </section>
+
+         <section class="acordeon">
+            <button class="button">Experiência Profissional</button>
+            <div class="content">
+                <ul class="experience" id="profile.professionalExperience">
+                </ul>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <a href="https://dio.me" target="_blank">
+                <img src="assets/img/logo-dio.svg" alt="Logo da DIO">
+            </a>
+        </footer>
+    </main>
+
+    <!-- JavaScript -->
+    <script src="assets/js/acordeon.js"></script>
+    <script src="assets/js/api.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

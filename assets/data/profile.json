@@ -1,0 +1,65 @@
+{
+    "name": "João Victor",
+    "photo":"https://avatars.githubusercontent.com/u/134209929?v=4",
+    "job":"Desenvolvedor Front-End",
+    "local":"São Paulo, Brasil",
+    "phone":"(12) 99219-7191",
+    "email":"joaogoncalves3m@gmail.com",
+    "skills": {
+        "hardSkills": [
+            {
+                "name":"HTML",
+                "logo":"https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/refs/heads/main/data/imgs/html.png"
+            },
+            {
+                "name":"CSS",
+                "logo":"https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/refs/heads/main/data/imgs/css.png"
+            },
+            {
+                "name":"JavaScript",
+                "logo":"https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/refs/heads/main/data/imgs/js.png"
+            },
+            {
+                "name":"React",
+                "logo":"https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/refs/heads/main/data/imgs/react.png"
+            }
+        ],
+        "softSkills": [
+            "Liderança",
+            "Organização",
+            "Trabalho em equipe",
+            "Proativo"
+        ]
+    },
+    "languages": [
+        "Português",
+        "Inglês (intermediário)"
+    ],
+    "education": [
+        {
+            "course": "Engenharia de Software - UMC (Universidade de Mogi Das Cruzes)",
+            "time": "2023 - 2026"
+        }
+    ],
+    "portfolio": [
+        {
+            "name": "Validação de Login",
+            "url": "https://github.com/goncalvesjv2/login-validacao"
+        },
+        {
+            "name": "Starbucks",
+            "url": "https://github.com/goncalvesjv2/starbucks"
+        },
+        {
+            "name": "Pokédex",
+            "url": "https://github.com/goncalvesjv2/pokedex"
+        }
+    ],
+    "professionalExperience": [
+        {
+            "name": "Aprendiz de Produção - Suzano",
+            "period": "2023 - 2024",
+            "description": "Atuei como aprendiz na área de produção, onde adquiri conhecimentos sobre processos industriais, segurança no trabalho e trabalho em equipe."
+        }
+    ]
+}

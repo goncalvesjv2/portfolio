@@ -1,0 +1,110 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0.5rem;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+    color: #fff;
+    background-color: #000;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    background-image: url(../img/background-top.svg);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 90vw;
+    height: 40vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: -1;
+}
+
+body::after {
+    content: "";
+    background-image: url(../img/background-bottom.svg);
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: 80vh;
+    height: 60vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: -1;
+}
+
+.main {
+    border: 1px solid #fff;
+    padding: 1rem;
+    border-radius: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+@font-face {
+    font-family: "Neue Machina";
+    src: url(../fonts/neue-machina-regular.otf);
+}
+
+.header h1 {
+    font-family: "Neue Machina", sans-serif;
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+    padding: 0;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+@media screen and (min-width: 768px) {
+    .main {
+        max-width: 768px;
+        margin: 0 auto;
+    }
+
+    .header .info {
+        padding: 0 1rem;
+    }
+
+    body::before {
+        height: 60vh;
+    }
+
+    body::after {
+        width: 100vw;
+        height: 80vh;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .main {
+        max-width: 900px;
+    }
+
+    body::before {
+        width: 60vw;
+    }
+}
+
+@media screen and (min-width: 1440px) {
+    body::before {
+        width: 60vw;
+        height: 90vh;
+    }
+
+    body::after {
+        width: 100vw;
+        height: 120vh;
+    }
+}
