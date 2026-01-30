@@ -18,8 +18,8 @@ body::before {
     position: fixed;
     top: 0;
     left: 0;
-    width: 90vw;
-    height: 40vh;
+    width: 100vw;
+    height: 50vh;
     background-repeat: no-repeat;
     background-size: cover;
     z-index: -1;
@@ -99,12 +99,11 @@ a:hover {
 
 @media screen and (min-width: 1440px) {
     body::before {
-        width: 60vw;
-        height: 90vh;
+        width: 75vw;
+        height: 100vh;
     }
 
     body::after {
-        width: 100vw;
         height: 120vh;
     }
 }
